@@ -1,0 +1,473 @@
+{
+  "eligible": 2504,
+  "n": 2504,
+  "folds": [
+    {
+      "population": "AFR",
+      "n": 661,
+      "metrics": {
+        "Majority": {
+          "correct": 649,
+          "accuracy": 0.9818456883509834,
+          "balanced": 0.5,
+          "matrix": [
+            [
+              0,
+              12
+            ],
+            [
+              0,
+              649
+            ]
+          ]
+        },
+        "Single marker (rs5051)": {
+          "correct": 657,
+          "accuracy": 0.9939485627836612,
+          "balanced": 0.8742295839753467,
+          "matrix": [
+            [
+              9,
+              3
+            ],
+            [
+              1,
+              648
+            ]
+          ]
+        },
+        "GA neural network": {
+          "correct": 657,
+          "accuracy": 0.9939485627836612,
+          "balanced": 0.8742295839753467,
+          "matrix": [
+            [
+              9,
+              3
+            ],
+            [
+              1,
+              648
+            ]
+          ]
+        },
+        "Eight-marker CatBoost": {
+          "correct": 657,
+          "accuracy": 0.9939485627836612,
+          "balanced": 0.8742295839753467,
+          "matrix": [
+            [
+              9,
+              3
+            ],
+            [
+              1,
+              648
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "population": "AMR",
+      "n": 347,
+      "metrics": {
+        "Majority": {
+          "correct": 296,
+          "accuracy": 0.8530259365994236,
+          "balanced": 0.5,
+          "matrix": [
+            [
+              0,
+              51
+            ],
+            [
+              0,
+              296
+            ]
+          ]
+        },
+        "Single marker (rs5051)": {
+          "correct": 341,
+          "accuracy": 0.9827089337175793,
+          "balanced": 0.9492912029676736,
+          "matrix": [
+            [
+              46,
+              5
+            ],
+            [
+              1,
+              295
+            ]
+          ]
+        },
+        "GA neural network": {
+          "correct": 346,
+          "accuracy": 0.9971181556195965,
+          "balanced": 0.9901960784313726,
+          "matrix": [
+            [
+              50,
+              1
+            ],
+            [
+              0,
+              296
+            ]
+          ]
+        },
+        "Eight-marker CatBoost": {
+          "correct": 346,
+          "accuracy": 0.9971181556195965,
+          "balanced": 0.9901960784313726,
+          "matrix": [
+            [
+              50,
+              1
+            ],
+            [
+              0,
+              296
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "population": "EAS",
+      "n": 504,
+      "metrics": {
+        "Majority": {
+          "correct": 496,
+          "accuracy": 0.9841269841269841,
+          "balanced": 0.5,
+          "matrix": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              496
+            ]
+          ]
+        },
+        "Single marker (rs5051)": {
+          "correct": 504,
+          "accuracy": 1.0,
+          "balanced": 1.0,
+          "matrix": [
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              496
+            ]
+          ]
+        },
+        "GA neural network": {
+          "correct": 504,
+          "accuracy": 1.0,
+          "balanced": 1.0,
+          "matrix": [
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              496
+            ]
+          ]
+        },
+        "Eight-marker CatBoost": {
+          "correct": 504,
+          "accuracy": 1.0,
+          "balanced": 1.0,
+          "matrix": [
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              496
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "population": "EUR",
+      "n": 503,
+      "metrics": {
+        "Majority": {
+          "correct": 325,
+          "accuracy": 0.6461232604373758,
+          "balanced": 0.5,
+          "matrix": [
+            [
+              0,
+              178
+            ],
+            [
+              0,
+              325
+            ]
+          ]
+        },
+        "Single marker (rs5051)": {
+          "correct": 488,
+          "accuracy": 0.9701789264413518,
+          "balanced": 0.9667588591184098,
+          "matrix": [
+            [
+              170,
+              8
+            ],
+            [
+              7,
+              318
+            ]
+          ]
+        },
+        "GA neural network": {
+          "correct": 499,
+          "accuracy": 0.9920477137176938,
+          "balanced": 0.9938461538461538,
+          "matrix": [
+            [
+              178,
+              0
+            ],
+            [
+              4,
+              321
+            ]
+          ]
+        },
+        "Eight-marker CatBoost": {
+          "correct": 499,
+          "accuracy": 0.9920477137176938,
+          "balanced": 0.9900345721694036,
+          "matrix": [
+            [
+              175,
+              3
+            ],
+            [
+              1,
+              324
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "population": "SAS",
+      "n": 489,
+      "metrics": {
+        "Majority": {
+          "correct": 423,
+          "accuracy": 0.8650306748466258,
+          "balanced": 0.5,
+          "matrix": [
+            [
+              0,
+              66
+            ],
+            [
+              0,
+              423
+            ]
+          ]
+        },
+        "Single marker (rs5051)": {
+          "correct": 487,
+          "accuracy": 0.9959100204498977,
+          "balanced": 0.9848484848484849,
+          "matrix": [
+            [
+              64,
+              2
+            ],
+            [
+              0,
+              423
+            ]
+          ]
+        },
+        "GA neural network": {
+          "correct": 489,
+          "accuracy": 1.0,
+          "balanced": 1.0,
+          "matrix": [
+            [
+              66,
+              0
+            ],
+            [
+              0,
+              423
+            ]
+          ]
+        },
+        "Eight-marker CatBoost": {
+          "correct": 489,
+          "accuracy": 1.0,
+          "balanced": 1.0,
+          "matrix": [
+            [
+              66,
+              0
+            ],
+            [
+              0,
+              423
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "overall": {
+    "Majority": {
+      "correct": 2189,
+      "accuracy": 0.8742012779552716,
+      "balanced": 0.5,
+      "matrix": [
+        [
+          0,
+          315
+        ],
+        [
+          0,
+          2189
+        ]
+      ]
+    },
+    "Single marker (rs5051)": {
+      "correct": 2477,
+      "accuracy": 0.9892172523961661,
+      "balanced": 0.9693728382170593,
+      "matrix": [
+        [
+          297,
+          18
+        ],
+        [
+          9,
+          2180
+        ]
+      ]
+    },
+    "GA neural network": {
+      "correct": 2495,
+      "accuracy": 0.9964057507987221,
+      "balanced": 0.992508719644398,
+      "matrix": [
+        [
+          311,
+          4
+        ],
+        [
+          5,
+          2184
+        ]
+      ]
+    },
+    "Eight-marker CatBoost": {
+      "correct": 2495,
+      "accuracy": 0.9964057507987221,
+      "balanced": 0.9884320592863306,
+      "matrix": [
+        [
+          308,
+          7
+        ],
+        [
+          2,
+          2187
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "rs699": {
+      "position": 230710048,
+      "alleles": [
+        "A",
+        "G"
+      ]
+    },
+    "rs5051": {
+      "position": 230714126,
+      "alleles": [
+        "C",
+        "T"
+      ]
+    },
+    "rs5050": {
+      "position": 230714140,
+      "alleles": [
+        "G",
+        "T"
+      ]
+    },
+    "rs4762": {
+      "position": 230710231,
+      "alleles": [
+        "A",
+        "G"
+      ]
+    },
+    "rs7079": {
+      "position": 230702585,
+      "alleles": [
+        "G",
+        "T"
+      ]
+    },
+    "rs2004776": {
+      "position": 230712956,
+      "alleles": [
+        "C",
+        "T"
+      ]
+    },
+    "rs2493132": {
+      "position": 230707811,
+      "alleles": [
+        "C",
+        "T"
+      ]
+    },
+    "rs2493137": {
+      "position": 230716370,
+      "alleles": [
+        "C",
+        "T"
+      ]
+    },
+    "rs2148582": {
+      "position": 230714053,
+      "alleles": [
+        "A",
+        "G"
+      ]
+    }
+  },
+  "markers": [
+    "rs5051",
+    "rs5050",
+    "rs4762",
+    "rs7079",
+    "rs2004776",
+    "rs2493132",
+    "rs2493137",
+    "rs2148582"
+  ]
+}
